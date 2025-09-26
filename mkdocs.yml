@@ -1,0 +1,50 @@
+site_name: Canteiro Seguro
+site_description: Sistema inteligente de geração de APR com IA
+site_author: João Guilherme Teixeira
+site_url: https://joaoguilhermeteixeira.github.io/Canteiro-Seguro-AI
+
+repo_name: JoaoGuilhermeTeixeira/Canteiro-Seguro-AI
+repo_url: https://github.com/JoaoGuilhermeTeixeira/Canteiro-Seguro-AI
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: blue
+      accent: light blue
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: blue
+      accent: light blue
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.code.annotate
+  icon:
+    repo: fontawesome/brands/github
+    edit: material/pencil
+    view: material/eye
+
+nav:
+  - Início: index.md
+  - Instalação: instalacao.md
+  - Configuração: configuracao.md
+  - Uso: uso.md
+  - API: api.md
+  - Troubleshooting: troubleshooting.md
+  - Contribuir: contribuicao.md
+
+plugins:
+  - search
+  - git-revision-date-localized
+  - minify:
+      minify_html: true
